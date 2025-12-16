@@ -1,0 +1,115 @@
+.wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 64px 24px;
+  background: radial-gradient(circle at 20% 20%, #12254b 0%, #070f1f 40%, #030712 100%);
+  font-family: var(--font-geist-sans);
+}
+
+.card {
+  background: linear-gradient(145deg, rgba(11, 22, 44, 0.95) 0%, rgba(9, 15, 29, 0.92) 100%);
+  border: 1px solid rgba(60, 94, 166, 0.35);
+  border-radius: 28px;
+  padding: clamp(32px, 4vw, 48px);
+  width: min(960px, 100%);
+  display: grid;
+  gap: clamp(24px, 4vw, 40px);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 25px 70px rgba(4, 12, 24, 0.7);
+  color: #ecf3ff;
+}
+
+.header {
+  display: grid;
+  gap: 16px;
+  max-width: 520px;
+}
+
+.badge {
+  width: fit-content;
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(76, 168, 255, 0.4);
+  background: rgba(28, 77, 158, 0.4);
+  font-size: 13px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #9ec8ff;
+}
+
+.title {
+  font-size: clamp(36px, 5vw, 52px);
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+
+.subtitle {
+  margin: 0;
+  line-height: 1.6;
+  color: rgba(219, 232, 255, 0.76);
+}
+
+.logo {
+  width: clamp(320px, 45vw, 520px);
+  justify-self: center;
+}
+
+.meta {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  padding-top: 12px;
+  border-top: 1px solid rgba(80, 120, 190, 0.25);
+}
+
+.meta h2 {
+  font-size: 16px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+  color: #9ec8ff;
+}
+
+.meta ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: rgba(236, 243, 255, 0.88);
+  font-family: var(--font-geist-mono);
+}
+
+.meta p {
+  margin: 0;
+  line-height: 1.6;
+  color: rgba(219, 232, 255, 0.8);
+}
+
+@media (max-width: 768px) {
+  .card {
+    border-radius: 22px;
+    padding: 28px;
+  }
+
+  .badge {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 540px) {
+  .wrapper {
+    padding: 48px 16px;
+  }
+
+  .card {
+    padding: 24px;
+  }
+
+  .logo {
+    width: 100%;
+  }
+}
